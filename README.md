@@ -2,14 +2,10 @@
 
 
 I’m a software engineer based in Melbourne, Australia.  
-I focus on **backend, fullstack**, and **practical AI systems**.
+I focus on **backend, fullstack**, and **AI engineering**.
 
 ### Tech I Use
 **Languages:** Python · TypeScript · Java
-
-### Interests
-- Distributed systems and scalable backend development  
-- ML implementation for real products  
 
 ### LeetCode
 (working on this for the next few months)  
