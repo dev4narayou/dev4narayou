@@ -6,12 +6,7 @@ I’m a software engineer based in Melbourne, Australia.
 ### Interests
 AI Engineering · Machine Learning · Fullstack Systems / Backend
 
-### LeetCode
-(working on this for the next few months)  
-
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode)](https://leetcode.com/dev4narayou/)
-
-![LeetCode Stats](https://leetcode.card.workers.dev/dev4narayou?theme=dark&font=baloo&extension=activity)
+bye
 
 <!--
 **dev4narayou/dev4narayou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
