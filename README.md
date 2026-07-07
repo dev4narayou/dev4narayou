@@ -6,7 +6,8 @@ I’m a software engineer based in Melbourne, Australia.
 ### Interests
 AI Engineering · Machine Learning · Fullstack Systems / Backend
 
-bye
+...bye 👋
+
 
 <!--
 **dev4narayou/dev4narayou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
