@@ -1,12 +1,10 @@
-## Hi there 👋
+## Hi 👋
 
-
-I’m a software engineer based in Melbourne, Australia.
-
+AI software engineer, building systems and agents for the real world.  
+Currently based in Melbourne, Australia.
 ### Interests
-AI Engineering · Machine Learning · Fullstack Systems / Backend
+AI Engineering · Machine Learning · Full Stack & Product Engineering  
 
-...bye 👋
 
 
 <!--
